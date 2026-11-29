@@ -1,0 +1,3 @@
+Import menggunakan cbimport dengan command berikut
+
+cbimport json --format lines -c http://localhost:8091 -u <login> -p <password> -d 'file://detail_kuis.json' -b 'sdg_simpul_db' --scope-collection-exp "kontent_pembelajaran.detail_kuis" -g %id_detail_kuis% 
