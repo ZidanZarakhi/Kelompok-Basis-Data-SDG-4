@@ -1,0 +1,3 @@
+Import materi pembelajaran menggunakan cbimport
+
+cbimport json --format lines -c http://localhost:8091 -u <login> -p <password> -d 'file://materi_pembelajaran.json' -b 'sdg_simpul_db' --scope-collection-exp 
